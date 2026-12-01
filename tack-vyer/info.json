@@ -1,0 +1,12 @@
+{
+  "name": "Tack-vyer",
+  "createdBy": "dstridsberg-cpu",
+  "createdAt": "2026-12-01T11:12:21.627Z",
+  "updatedBy": "dstridsberg-cpu",
+  "updatedAt": "2026-12-01T11:12:21.627Z",
+  "department": "checkout",
+  "owners": [
+    "dstridsberg-cpu"
+  ],
+  "kind": "bundle"
+}
