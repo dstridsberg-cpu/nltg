@@ -13,6 +13,12 @@
       "added": "2026-11-23T15:07:33.671Z",
       "addedBy": "dstridsberg-cpu",
       "department": "designops"
+    },
+    {
+      "login": "TereseLindberg",
+      "role": "admin",
+      "added": "2026-12-03T16:14:58.504Z",
+      "addedBy": "dstridsberg-cpu"
     }
   ],
   "departments": [
